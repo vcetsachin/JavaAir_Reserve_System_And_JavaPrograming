@@ -6,7 +6,7 @@ public class ChekcWeatherStringPalindrom {
         System.out.println("Check Palindrome or not");
         //Example "nayan"
         boolean palindrome = true;
-        String name = "Nayann";
+        String name = "Nayan";
         String capital = name.toLowerCase();
         int j= capital.length()-1;
         for (int i=0; i<capital.length(); i++){
